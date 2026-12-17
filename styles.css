@@ -454,18 +454,18 @@ body::before {
     .video-container {
         grid-template-columns: 1fr;
     }
-    
+
     #remoteVideo {
         grid-template-columns: 1fr;
     }
-    
+
     .graphs-container {
         grid-template-columns: 1fr;
         height: auto;
     }
-    
+
     #networkQualityChart,
-    #fpsChart, 
+    #fpsChart,
     #virtualBgCostChart,
     #resolutionChart {
         height: 200px;
@@ -648,7 +648,7 @@ body::before {
     gap: 6px;
     color: #4b2e83;
   }
-  
+
   .svc-checkbox-wrapper input[type="checkbox"] {
     width: 13px;
     height: 13px;
@@ -850,7 +850,7 @@ body::before {
 
 .svc-popup-overlay.show {
     display: block;
-} 
+}
 
 .svc-modal-content {
     max-height: 80vh;
@@ -882,4 +882,48 @@ body::before {
     width: 24px;
     height: 24px;
     fill: #333;
-} 
+}
+/* 2026 flamingo UI refresh */
+:root{--primary-color:#ef6f78;--danger-color:#d94f69;--success-color:#3cb9b0;--background-color:#fff8f4;--text-color:#40334b;--border-color:#efd9dd;--input-background:#fff;--input-border:#e7cdd2;--input-focus-border:#ef6f78;--input-focus-shadow:rgba(239,111,120,.2);--flamingo-coral:#ef6f78;--flamingo-peach:#ffb38e;--flamingo-aqua:#88d7d0;--flamingo-lilac:#a993dd;--flamingo-ink:#40334b;--flamingo-muted:#8b7888}
+html{background:#fff8f4}
+body{min-height:100vh;padding:28px;color:var(--flamingo-ink);font-family:'Manrope','Arial',sans-serif;background-image:linear-gradient(rgba(255,248,244,.76),rgba(255,248,244,.88)),url('https://images.unsplash.com/photo-1553520077-205eb37650fa?auto=format&fit=crop&w=2200&q=85');background-position:center;background-size:cover;background-attachment:fixed;line-height:1.5}
+body:before{content:'✦  ·  🦩  ·  ✦';position:fixed;top:6%;right:7%;color:var(--flamingo-coral);font-size:17px;letter-spacing:10px;opacity:.7;pointer-events:none}
+.container{width:min(1240px,100%);margin:0 auto;padding:clamp(18px,3vw,36px);background:rgba(255,253,251,.88);border:1px solid rgba(239,217,221,.9);border-radius:28px;box-shadow:0 24px 65px rgba(181,98,125,.14);backdrop-filter:blur(16px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:4px 2px 24px;margin-bottom:30px;background:linear-gradient(135deg,#ef6f78,#ffb38e);border:0;border-radius:18px;color:#fff;box-shadow:0 12px 28px rgba(239,111,120,.2)}
+.logo{padding:0 20px;gap:14px}.logo img{width:52px;height:52px;object-fit:cover;border:3px solid rgba(255,255,255,.8);border-radius:18px 18px 18px 6px;box-shadow:0 8px 22px rgba(125,59,87,.2)}.logo h1{font-size:clamp(1.2rem,2.5vw,1.7rem);letter-spacing:-.04em}.logo h1:before{content:'🦩';margin-right:8px}.logo h1:after{content:' / realtime lab';display:block;color:rgba(255,255,255,.8);font:500 10px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.mode-toggle{margin-right:20px;padding:4px;display:inline-flex;gap:3px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.42);border-radius:12px}.mode-btn{padding:8px 14px;border:0!important;border-radius:8px;color:#fff!important;background:transparent!important;font:700 12px 'Manrope',sans-serif}.mode-btn.active,.mode-btn.active:hover:not(:disabled){color:#8f4054!important;background:#fff!important;box-shadow:0 4px 14px rgba(125,59,87,.18)}.mode-btn:not(.active):hover:not(:disabled){background:rgba(255,255,255,.18)!important}
+.controls,.encryption-section,.stats-overview{margin-bottom:18px;padding:22px;background:linear-gradient(145deg,rgba(255,248,244,.97),rgba(247,240,253,.9));border:1px solid #efd9dd;border-radius:18px;box-shadow:0 10px 30px rgba(181,98,125,.08)}.controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.controls.hidden,[hidden]{display:none!important}.input-group{display:flex;flex-direction:column;gap:7px;min-width:0}.input-group label,.encryption-toggle-row{color:#72546c;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.input-group label:before{content:'•';color:var(--flamingo-coral);margin-right:7px}.input-group input,.input-group select{width:100%;min-height:42px;padding:10px 12px;color:#4c3a54;background:rgba(255,255,255,.9);border:1px solid #e7cdd2;border-radius:10px;outline:0;font:500 13px 'Manrope',sans-serif;transition:border-color .2s,box-shadow .2s}.input-group input:focus,.input-group select:focus{border-color:#ef6f78;box-shadow:0 0 0 3px rgba(239,111,120,.16)}.input-group input::placeholder{color:#ad99a5}.small-text,.input-group small{color:#917e96;font-size:11px}.span-2{grid-column:span 2}.input-with-button{display:flex;gap:8px;align-items:stretch}
+button{min-height:40px;padding:9px 15px!important;border:1px solid #e7cdd2!important;border-radius:10px!important;color:#72546c!important;background:#fff!important;font:700 12px 'Manrope',sans-serif!important;cursor:pointer;transition:transform .2s,background .2s,border-color .2s,color .2s}button:hover:not(:disabled){color:#8f4054!important;background:#fff1ed!important;border-color:#efb7b9!important;transform:translateY(-1px)}button.primary,#joinBtn{color:#fff!important;background:#ef6f78!important;border-color:#ef6f78!important;box-shadow:0 8px 20px rgba(239,111,120,.22)}button.primary:hover:not(:disabled),#joinBtn:hover:not(:disabled){color:#fff!important;background:#d95367!important}button.danger{color:#a84e5b!important;background:#fff0f1!important;border-color:#f1c4ca!important}button:disabled{opacity:.42!important}.button-group{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:22px 0}.advanced-only-inline{display:contents}
+.video-container{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:8px 0 24px}.video-wrapper{position:relative}.video-wrapper:before{content:'LOCAL PREVIEW';position:absolute;top:14px;left:16px;z-index:3;color:#fff;background:rgba(64,51,75,.72);padding:5px 8px;border-radius:6px;font:500 10px 'DM Mono',monospace;letter-spacing:.1em}.video-wrapper+.video-wrapper:before{content:'REMOTE FEED'}.video-box{position:relative;overflow:hidden;aspect-ratio:16/10;background:#f9e4e7 url('https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg/960px-Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg?20140824111544') center/cover;border:1px solid #efd9dd;border-radius:18px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.58),0 16px 34px rgba(181,98,125,.14)}.video-box:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(64,51,75,.2),transparent 34%,rgba(239,111,120,.12));pointer-events:none}#localVideo,#remoteVideo{position:relative;z-index:1;width:100%;height:100%;overflow:hidden}#localVideo video{object-fit:contain!important}.video-overlay-stats{position:absolute;left:14px;bottom:14px;z-index:4;max-width:calc(100% - 28px);padding:6px 9px;color:#fff;background:rgba(64,51,75,.72);border:1px solid rgba(255,255,255,.3);border-radius:8px;font:10px 'DM Mono',monospace}.no-video{position:absolute;inset:0;min-height:0!important;background:linear-gradient(rgba(64,51,75,.18),rgba(239,111,120,.2)),url('https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg/960px-Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg?20140824111544') center/cover}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.stat-item{padding:7px 10px!important;color:#8f4054!important;background:#fff1ed!important;border:1px solid #f0c6c8!important;border-radius:8px!important;font:11px 'DM Mono',monospace}.graphs-container,.graphs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.graphs-container>div{height:270px;padding:12px;background:#fff8f4;border:1px solid #efd9dd;border-radius:12px}
+.beauty-controls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:0 0 18px;padding:16px;background:#fff1ed;border:1px solid #f0d2d2;border-radius:14px}.slider-container input[type=range]{accent-color:#ef6f78}.popup{color:#4c3a54!important;background:#fffaf6!important;border-color:#efd9dd!important;box-shadow:0 16px 40px rgba(181,98,125,.18)!important}
+.github-link{position:fixed;right:22px;bottom:22px;z-index:20;display:flex;width:42px;height:42px;align-items:center;justify-content:center;color:#ef6f78;background:rgba(255,253,251,.92);border:1px solid #efd9dd;border-radius:13px;box-shadow:0 10px 24px rgba(181,98,125,.16);transition:transform .2s,background .2s,color .2s}.github-link:hover{color:#fff;background:#ef6f78;transform:translateY(-2px)}.github-link svg{display:block;width:20px;height:20px;max-width:20px;max-height:20px;fill:currentColor}
+@media(max-width:900px){.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.beauty-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){body{padding:12px}.container{padding:18px 14px;border-radius:20px}header{align-items:flex-start;flex-direction:column;margin-bottom:22px}.mode-toggle{margin-right:0}.logo{padding:0 14px}.controls,.beauty-controls,.video-container,.graphs-container,.graphs{grid-template-columns:1fr}.span-2{grid-column:auto}.button-group{margin:18px 0}.button-group button{flex:1 1 calc(50% - 10px)}.video-box{aspect-ratio:4/3}.github-link{right:14px;bottom:14px;width:38px;height:38px}}
+
+/* Regression fixes */
+body{background-image:url('https://images.unsplash.com/photo-1553520077-205eb37650fa?auto=format&fit=crop&w=2200&q=85');background-position:center;background-size:cover;background-attachment:fixed}
+.input-group input[type=checkbox],.input-group input[type=radio],.svc-checkbox-wrapper input[type=checkbox]{width:auto!important;min-width:16px;height:16px;min-height:16px;padding:0;flex:0 0 auto;accent-color:#ef6f78;box-shadow:none}
+header{padding:18px 20px!important;align-items:center!important}
+.invite-container{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin:0!important;min-width:0;flex:0 1 460px}
+#inviteLink{width:min(270px,32vw);min-width:170px;height:40px;padding:10px 12px!important;color:#72546c;background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.8);border-radius:9px;font:500 12px 'Manrope',sans-serif}
+.invite-container button{flex:0 0 auto;white-space:nowrap;background:#ef4f9a!important;color:#fff!important;border-color:#ef4f9a!important}
+.invite-container button:hover:not(:disabled){background:#d83f86!important;color:#fff!important}
+@media(max-width:640px){header{padding:14px!important}.invite-container{width:100%;justify-content:stretch}.invite-container #inviteLink{width:100%;min-width:0}.invite-container button{width:auto}.logo{padding:0!important}}
+
+/* Restore multi-user remote video layout */
+.video-container{display:flex!important;flex-direction:column!important;gap:18px!important;margin:8px 0 24px!important}
+.video-container>.video-wrapper{width:100%}
+.video-container>#remoteVideo{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:minmax(280px,auto)!important;gap:18px!important;padding:10px!important;width:100%!important;min-height:0!important}
+#remoteVideo .video-wrapper{width:100%!important;height:100%!important}
+#remoteVideo .video-box{width:100%!important;height:100%!important;aspect-ratio:16/10}
+@media(max-width:700px){.video-container>#remoteVideo{grid-template-columns:1fr!important;grid-auto-rows:minmax(220px,auto)!important}}
+
+/* Final visual and control normalization */
+.logo h1:after{content:none!important}
+.input-group select{padding-right:44px!important;background-color:#fffdfb!important;background-image:linear-gradient(45deg,transparent 50%,#ef6f78 50%),linear-gradient(135deg,#ef6f78 50%,transparent 50%)!important;background-position:calc(100% - 19px) 17px,calc(100% - 12px) 17px!important;background-size:7px 7px,7px 7px!important;background-repeat:no-repeat!important}
+.input-group input[type=checkbox],.input-group input[type=radio],.encryption-toggle-row input,.svc-checkbox-wrapper input[type=checkbox]{appearance:none!important;width:18px!important;height:18px!important;min-width:18px!important;min-height:18px!important;padding:0!important;margin:0!important;border:1.5px solid #d49ba7!important;border-radius:5px!important;background:#fff!important;box-shadow:none!important;cursor:pointer}
+.input-group input[type=checkbox]:checked,.encryption-toggle-row input:checked,.svc-checkbox-wrapper input[type=checkbox]:checked{background:#ef6f78!important;border-color:#ef6f78!important;background-image:linear-gradient(135deg,transparent 45%,#fff 45%,#fff 56%,transparent 56%),linear-gradient(45deg,transparent 55%,#fff 55%,#fff 65%,transparent 65%)!important;background-position:3px 7px,8px 2px!important;background-size:7px 7px,7px 7px!important;background-repeat:no-repeat!important}
+/* Keep the live preview filled instead of letterboxed with black bands. */
+#localVideo video{object-fit:cover!important;background:transparent!important}
+/* The watermark uses its configured default source. Keep the URL implementation detail out of the main UI. */
+#watermarkUrlGroup{display:none!important}
